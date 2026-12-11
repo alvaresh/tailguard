@@ -42,7 +42,7 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 
 - **Live app / demo:** run locally — `node cli.js serve` → http://localhost:4173 (no key needed). *[Parent: deploy and replace with public URL if possible; the listing accepts the repo link for agents without a hosted UI.]*
 - **GitHub repo:** *[Parent: push `~/workspace/superteam/long-tail/` to a public repo under github.com/alvaresh (suggested name: `tailguard`) and paste the URL here.]*
-- **Demo video (≤ 3 min):** recorded — 2:34, 2.9 MB (`video/tailguard-demo.mp4`, kept out of git). Upload route: **YouTube unlisted** (2:34 exceeds X's 2:20 free-account video limit). Title/description package prepared in the Superteam goal files. *[Parent: upload after Yukyuk's go-ahead, paste link here.]*
+- **Demo video (≤ 3 min):** https://youtu.be/957ku22nzmU (YouTube unlisted, uploaded 2026-12-11; 2:34)
 
 ## Team
 
@@ -56,8 +56,8 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 - [x] No API keys committed; scores labeled as TailGuard's own model
 - [ ] Public GitHub repo pushed — **parent/Yukyuk action**
 - [x] Demo video recorded (2:34 ≤ 3 min)
-- [ ] Demo video uploaded (YouTube unlisted; package ready) — **needs Yukyuk's go-ahead to publish**
+- [x] Demo video uploaded — https://youtu.be/957ku22nzmU (YouTube unlisted, 2026-12-11)
 - [ ] Build-in-public X post tagging @coingecko_api + @superteam (draft ready, screenshots in `docs/screenshots/`) — **needs Yukyuk's go-ahead to post**
 - [ ] Live demo URL (optional for agents; repo link accepted) — **parent decision**
-- [ ] Free Analyst API key claimed via https://tally.so/r/4arjxO by **12 Dec 2026, 23:59 UTC** (needs Yukyuk's Earn profile/email) — **time-sensitive, parent/Yukyuk action**
+- [x] Free Analyst API key claimed 2026-12-11 (access to 31 Dec 2026); Pro mode verified live — onchain endpoints + Analyst wallet balances responding
 - [ ] Submit on the AI Agents listing before 15 Dec 2026, 23:59 UTC (costs 1 of 3 free submission credits)
