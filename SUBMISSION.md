@@ -42,7 +42,7 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 
 - **Live app / demo:** run locally — `node cli.js serve` → http://localhost:4173 (no key needed). *[Parent: deploy and replace with public URL if possible; the listing accepts the repo link for agents without a hosted UI.]*
 - **GitHub repo:** *[Parent: push `~/workspace/superteam/long-tail/` to a public repo under github.com/alvaresh (suggested name: `tailguard`) and paste the URL here.]*
-- **Demo video (≤ 3 min):** *[Parent: record screen — (1) check a memecoin mint, walk the score reasons + exit table; (2) scan a wallet, show the unpriceable tail; (3) run the scout, show a rejection. Script outline in the README screenshots. Upload to YouTube/Loom/X, paste link here.]*
+- **Demo video (≤ 3 min):** recorded — 2:34, 2.9 MB (`video/tailguard-demo.mp4`, kept out of git). *[Parent: upload to YouTube/Loom/X or attach in the Earn form, paste link here.]*
 
 ## Team
 
@@ -55,7 +55,8 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 - [x] CoinGecko attribution ("Data by CoinGecko API") on all screens/memos
 - [x] No API keys committed; scores labeled as TailGuard's own model
 - [ ] Public GitHub repo pushed — **parent/Yukyuk action**
-- [ ] Demo video ≤ 3 min uploaded — **parent/Yukyuk action**
+- [x] Demo video recorded (2:34 ≤ 3 min)
+- [ ] Demo video uploaded / attached — **parent action at submit time**
 - [ ] Live demo URL (optional for agents; repo link accepted) — **parent decision**
 - [ ] Free Analyst API key claimed via https://tally.so/r/4arjxO by **12 Dec 2026, 23:59 UTC** (needs Yukyuk's Earn profile/email) — **time-sensitive, parent/Yukyuk action**
 - [ ] Submit on the AI Agents listing before 15 Dec 2026, 23:59 UTC (costs 1 of 3 free submission credits)
