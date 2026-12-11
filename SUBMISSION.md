@@ -41,7 +41,7 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 ## Links
 
 - **Live app / demo:** run locally — `node cli.js serve` → http://localhost:4173 (no key needed). *[Parent: deploy and replace with public URL if possible; the listing accepts the repo link for agents without a hosted UI.]*
-- **GitHub repo:** *[Parent: push `~/workspace/superteam/long-tail/` to a public repo under github.com/alvaresh (suggested name: `tailguard`) and paste the URL here.]*
+- **GitHub repo:** https://github.com/alvaresh/tailguard (public, pushed 2026-12-11)
 - **Demo video (≤ 3 min):** https://youtu.be/957ku22nzmU (YouTube unlisted, uploaded 2026-12-11; 2:34)
 
 ## Team
@@ -54,7 +54,7 @@ Node.js (≥18, zero npm dependencies) · CoinGecko Pro API / GeckoTerminal publ
 - [x] README with setup steps, `.env.example` (no real keys), "How CoinGecko API is used", "How Solana is used", 3 screenshots
 - [x] CoinGecko attribution ("Data by CoinGecko API") on all screens/memos
 - [x] No API keys committed; scores labeled as TailGuard's own model
-- [ ] Public GitHub repo pushed — **parent/Yukyuk action**
+- [x] Public GitHub repo pushed — https://github.com/alvaresh/tailguard (2026-12-11)
 - [x] Demo video recorded (2:34 ≤ 3 min)
 - [x] Demo video uploaded — https://youtu.be/957ku22nzmU (YouTube unlisted, 2026-12-11)
 - [ ] Build-in-public X post tagging @coingecko_api + @superteam (draft ready, screenshots in `docs/screenshots/`) — **needs Yukyuk's go-ahead to post**
